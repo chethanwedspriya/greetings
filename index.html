@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Wishes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff8f9, #fffdf8, #f7f2ff);
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* Animation Layer */
+.animations {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Rose Petals */
+.petal {
+    position: absolute;
+    top: -60px;
+    font-size: 22px;
+    opacity: 0.9;
+    animation: petalFall linear infinite;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+}
+
+@keyframes petalFall {
+    0% {
+        transform: translateY(-60px) translateX(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(50vh) translateX(25px) rotate(180deg);
+    }
+
+    100% {
+        transform: translateY(110vh) translateX(60px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Sparkles */
+.sparkle {
+    position: absolute;
+    top: -20px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.9);
+    box-shadow: 0 0 12px rgba(255,255,255,0.9);
+    animation: sparkleFall linear infinite;
+}
+
+@keyframes sparkleFall {
+    0% {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) translateX(40px);
+        opacity: 0;
+    }
+}
+
+.container {
+    max-width: 520px;
+    padding: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.card {
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(6px);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    animation: fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Illustration section */
+.illustration {
+    margin-top: 30px;
+}
+
+.illustration img {
+    width: 100%;
+    max-width: 300px;
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Weds text */
+.weds-text {
+    margin-top: 12px;
+}
+
+.weds-text h3 {
+    margin: 5px 0;
+}
+
+.weds-text p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Floating image animation */
+@keyframes float {
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Animated Background -->
+<div class="animations">
+
+    <!-- Rose Petal Shower -->
+    <!-- Rose Petal Shower -->
+<div class="petal" style="left:2%; animation-duration:8s;">🌸</div>
+<div class="petal" style="left:8%; animation-duration:11s;">🌸</div>
+<div class="petal" style="left:14%; animation-duration:9s;">🌸</div>
+<div class="petal" style="left:20%; animation-duration:12s;">🌸</div>
+<div class="petal" style="left:28%; animation-duration:10s;">🌸</div>
+<div class="petal" style="left:35%; animation-duration:14s;">🌸</div>
+<div class="petal" style="left:42%; animation-duration:8s;">🌸</div>
+<div class="petal" style="left:50%; animation-duration:13s;">🌸</div>
+<div class="petal" style="left:58%; animation-duration:9s;">🌸</div>
+<div class="petal" style="left:65%; animation-duration:12s;">🌸</div>
+<div class="petal" style="left:72%; animation-duration:10s;">🌸</div>
+<div class="petal" style="left:78%; animation-duration:15s;">🌸</div>
+<div class="petal" style="left:84%; animation-duration:9s;">🌸</div>
+<div class="petal" style="left:90%; animation-duration:11s;">🌸</div>
+<div class="petal" style="left:96%; animation-duration:8s;">🌸</div>
+    <!-- Sparkles -->
+    <div class="sparkle" style="left:10%; animation-duration:7s;"></div>
+    <div class="sparkle" style="left:25%; animation-duration:9s;"></div>
+    <div class="sparkle" style="left:40%; animation-duration:8s;"></div>
+    <div class="sparkle" style="left:58%; animation-duration:10s;"></div>
+    <div class="sparkle" style="left:75%; animation-duration:7s;"></div>
+    <div class="sparkle" style="left:90%; animation-duration:9s;"></div>
+
+</div>
+
+<div class="container">
+<div class="card">
+
+<h1>Congratulations 🎉</h1>
+
+<p>
+Wishing you both a wonderful journey ahead filled with happiness,
+success, and countless beautiful moments together.
+</p>
+
+<p>
+It has always been a pleasure working with you. Thank you for your kindness
+and support — wishing you the very best in this new chapter of life.
+</p>
+
+<!-- Illustration -->
+<div class="illustration">
+    <img src="img.jpg" alt="Wedding Couple Illustration">
+
+    <div class="weds-text">
+        <h3>💍 Chethan Weds Priya 💍</h3>
+    </div>
+</div>
+
+<footer>– Best wishes <br> Jyoti</footer>
+
+</div>
+</div>
+
+</body>
+</html>
